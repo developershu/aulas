@@ -31,7 +31,7 @@ return [
     |
     */
 
-    'lifetime' => env('SESSION_LIFETIME', 2),
+    'lifetime' => (int) env('SESSION_LIFETIME', 120),
 
     'expire_on_close' => false,
 
@@ -142,7 +142,16 @@ return [
     |
     */
 
-    'path' => '/',
+    /*
+    |--------------------------------------------------------------------------
+    | Session Cookie Path
+    |--------------------------------------------------------------------------
+    |
+    | You may change the path for which the session cookie will be available.
+    | For deployments under a subdirectory, set the `SESSION_PATH` env var.
+    |
+    */
+    'path' => env('SESSION_PATH', '/'),
 
     /*
     |--------------------------------------------------------------------------

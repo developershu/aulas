@@ -104,7 +104,7 @@ class EventController extends Controller
             ]);
 
             // Enviar correo
-            Mail::to('juancruzfilippini@gmail.com')
+            Mail::to('juancruz.filippini@hospital.uncu.edu.ar')
                 ->cc(['dn.an.navarro@gmail.com', 'academica@hospital.uncu.edu.ar', 'nicolena.andrioli@hospital.uncu.edu.ar'])
                 ->send(new NewEventNotification($event->toArray()));
         }

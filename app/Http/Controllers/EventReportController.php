@@ -29,6 +29,7 @@ class EventReportController extends Controller
 
         // Obtener eventos desde la base de datos
         $eventos = Event::whereBetween('date', [$startDate, $endDate])
+            ->whereNull('deleted_at')
             ->orderBy('date')
             ->get();
 
